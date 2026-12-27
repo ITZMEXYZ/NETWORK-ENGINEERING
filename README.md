@@ -35,7 +35,7 @@ I created this repository to document my learning journey, develop my technical 
 
 ---
 
-## 💻 Technical Skills
+## 💻 Technical Skills Learned
 
 - IP Addressing and Subnetting
 - LAN and WAN Configuration
