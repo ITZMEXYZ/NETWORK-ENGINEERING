@@ -40,15 +40,6 @@ I created this repository to document my learning journey, develop my technical 
 - IP Addressing and Subnetting
 - LAN and WAN Configuration
 - VLAN Configuration
-- Inter-VLAN Routing
-- Static and Dynamic Routing
-- DHCP and DNS Configuration
-- Network Troubleshooting
-- Wireless Network Configuration
-- Access Control Lists (ACL)
-- Network Security Fundamentals
-- Packet Analysis
-- Network Automation
 
 ---
 
