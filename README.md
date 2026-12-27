@@ -25,38 +25,13 @@ I created this repository to document my learning journey, develop my technical 
 | # | Project | Technologies | Difficulty |
 |---|---|---|---|
 | 01 | Small Office Network Design | Cisco Packet Tracer, DHCP, DNS | Beginner |
-| 02 | VLAN and Inter-VLAN Routing | VLAN, Trunking, Router-on-a-Stick | Beginner |
-| 03 | Static and Dynamic Routing | Static Routing, OSPF, RIP | Beginner–Intermediate |
-| 04 | Enterprise Multi-Branch Network | Cisco Packet Tracer, ACL, DHCP | Intermediate |
-| 05 | Network Traffic Analysis | Wireshark, TCP/IP, DNS | Intermediate |
-| 06 | Network Security and Firewall | ACL, Firewall, DMZ | Intermediate |
-| 07 | Enterprise Wireless Network | WLAN, WPA2/WPA3 | Intermediate |
-| 08 | Network Monitoring System | Zabbix, SNMP, PRTG | Advanced |
-| 09 | Site-to-Site VPN Implementation | IPsec, VPN | Advanced |
-| 10 | Python Network Automation | Python, Netmiko, SSH | Advanced |
-
+| 02 | VLAN Configuration | VLAN | Beginner |
 ---
 
 ## 🛠️ Tools and Technologies
 
 ### Networking
 - Cisco Packet Tracer
-- GNS3
-- EVE-NG
-
-### Network Analysis and Security
-- Wireshark
-- Kali Linux
-- Nmap
-
-### Operating Systems and Servers
-- Ubuntu Server
-- Windows
-
-### Programming and Automation
-- Python
-- Netmiko
-- SSH
 
 ---
 
