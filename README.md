@@ -31,14 +31,14 @@ I created this repository to document my learning journey, develop my technical 
 
 | MP | Title | Lesson | Skills Learned |
 |---|---|---|---|
-| 01 | Network Representation  | Network Observation | Observation of network |
+| 01 | Network Representation  | Network Observation | Observation of Network |
 | 02 | CLI Configuration | Intermediary Configuration | Configuration |
-| 03 | Small Office Network Design | Cisco Packet Tracer, DHCP, DNS | Beginner |
-| 04 | VLAN Configuration | VLAN | Beginner |
-| 05 | Network Representation  | Network Observation | Observation of network |
-| 06 | CLI Configuration | Intermediary Configuration | Configuration |
-| 07 | Network Representation  | Network Observation | Observation of network |
-| 08 | CLI Configuration | Intermediary Configuration | Configuration |
+| 03 | Simple Network | Network Creation and Configuration | Network Creation |
+| 04 | Router and Switch Configuration | Configuration | Configuration |
+| 05 | Configuration Tasks  | Servers Configuration | DHCP and TFTP Server Configuration |
+| 06 | IP Addressing and Subnetting | Creating a IP Address Table | Subnetting and IP Addressing |
+| 07 | IP and VLSM Addressing  | VLSM Addressing Scheme | Creating VLSM Addressing Scheme |
+| 08 | PT Activity  | Intermediary Configuration | Configuration |
 | 09 | Network Representation  | Network Observation | Observation of network |
 | 10 | CLI Configuration | Intermediary Configuration | Configuration |
 | 11 | Network Representation  | Network Observation | Observation of network |
