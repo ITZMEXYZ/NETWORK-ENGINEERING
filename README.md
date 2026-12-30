@@ -1,4 +1,4 @@
-
+<img width="324" height="214" alt="image" src="https://github.com/user-attachments/assets/1f691d22-c10f-487e-a8a1-518af3e53a10" />
 # 🌐 Network Engineering Projects and Activities in School
 
 Welcome to my **Network Engineering Projects Repository!**
@@ -28,6 +28,23 @@ I created this repository to document my learning journey, develop my technical 
 | 02 | VLAN Configuration | VLAN | Beginner |
 ---
 
+## 📂 School Activities
+
+| MP | Title | Lesson | Skills Learned |
+|---|---|---|---|
+| 01 | Network Representation  | Network Observation | Observation of network |
+| 02 | CLI Configuration | Intermediary Configuration | Configuration |
+| 03 | Small Office Network Design | Cisco Packet Tracer, DHCP, DNS | Beginner |
+| 04 | VLAN Configuration | VLAN | Beginner |
+| 05 | Network Representation  | Network Observation | Observation of network |
+| 06 | CLI Configuration | Intermediary Configuration | Configuration |
+| 07 | Network Representation  | Network Observation | Observation of network |
+| 08 | CLI Configuration | Intermediary Configuration | Configuration |
+| 09 | Network Representation  | Network Observation | Observation of network |
+| 10 | CLI Configuration | Intermediary Configuration | Configuration |
+| 11 | Network Representation  | Network Observation | Observation of network |
+| 12 | CLI Configuration | Intermediary Configuration | Configuration |
+---
 ## 🛠️ Tools and Technologies
 
 ### Networking
