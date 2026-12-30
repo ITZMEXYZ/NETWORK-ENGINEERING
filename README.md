@@ -1,5 +1,5 @@
 
-# 🌐 Network Engineering Projects
+# 🌐 Network Engineering Projects and Activities in School
 
 Welcome to my **Network Engineering Projects Repository!**
 
