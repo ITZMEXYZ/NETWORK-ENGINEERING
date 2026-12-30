@@ -91,7 +91,7 @@ My goal is to become a skilled **Network Engineer** capable of designing, implem
 
 - **GitHub:** [Your GitHub Profile](https://github.com/yourusername)
 - **LinkedIn:** ([Zy E. Banez](https://www.linkedin.com/in/ba%C3%B1ez-zy-e-51032640b/))
-- **Facebook:** ([Zy E. Banez](https://www.facebook.com/zyescote.banez.5))
+- **Facebook:** [Zy E. Banez](https://www.facebook.com/zyescote.banez.5)
 
 ---
 
