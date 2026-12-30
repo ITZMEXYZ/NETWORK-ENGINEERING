@@ -1,4 +1,3 @@
-<img width="324" height="214" alt="image" src="https://github.com/user-attachments/assets/1f691d22-c10f-487e-a8a1-518af3e53a10" />
 # 🌐 Network Engineering Projects and Activities in School
 
 Welcome to my **Network Engineering Projects Repository!**
