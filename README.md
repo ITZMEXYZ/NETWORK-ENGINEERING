@@ -90,8 +90,8 @@ My goal is to become a skilled **Network Engineer** capable of designing, implem
 ## 📬 Connect With Me
 
 - **GitHub:** [Your GitHub Profile](https://github.com/yourusername)
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
-- **Portfolio:** [Your Portfolio Website](https://example.com)
+- **LinkedIn:** [Your LinkedIn Profile]([https://www.linkedin.com/](https://www.linkedin.com/in/ba%C3%B1ez-zy-e-51032640b/))
+- **Facebook:** [Your Portfolio Website]([https://example.com](https://www.facebook.com/zyescote.banez.5))
 
 ---
 
